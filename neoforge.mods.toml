@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="tierforge"
+version="1.0.0"
+displayName="TierForge"
+description='''
+Mod-compatible dynamic item tiering, random affixes, anvil upgrading (+0 to +5), tier evolution, and reforging for Minecraft 1.21.1 NeoForge.
+'''
+
+[[dependencies.tierforge]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tierforge]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"

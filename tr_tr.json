@@ -1,0 +1,13 @@
+{
+  "item.tierforge.reforge_crystal": "Yeniden İşleme Kristali",
+  "item.tierforge.ascension_core": "Yükseltme Çekirdeği",
+  "tierforge.tier.cursed": "Lanetli",
+  "tierforge.tier.flawed": "Kusurlu",
+  "tierforge.tier.common": "Sıradan",
+  "tierforge.tier.uncommon": "Nadir",
+  "tierforge.tier.rare": "Ender",
+  "tierforge.tier.epic": "Destansı",
+  "tierforge.tier.legendary": "Efsanevi",
+  "tierforge.tier.mythic": "Mitik",
+  "tierforge.tooltip.ready_to_evolve": "Örs'te Yükseltme Çekirdeği ile üst kademeye evrilebilir!"
+}

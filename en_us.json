@@ -1,0 +1,13 @@
+{
+  "item.tierforge.reforge_crystal": "Reforge Crystal",
+  "item.tierforge.ascension_core": "Ascension Core",
+  "tierforge.tier.cursed": "Cursed",
+  "tierforge.tier.flawed": "Flawed",
+  "tierforge.tier.common": "Common",
+  "tierforge.tier.uncommon": "Uncommon",
+  "tierforge.tier.rare": "Rare",
+  "tierforge.tier.epic": "Epic",
+  "tierforge.tier.legendary": "Legendary",
+  "tierforge.tier.mythic": "Mythic",
+  "tierforge.tooltip.ready_to_evolve": "Ready to evolve to next tier on Anvil with Ascension Core!"
+}
