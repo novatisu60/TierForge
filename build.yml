@@ -1,4 +1,4 @@
-name: Build TierForge JAR
+name: Build TierForge Tools & Mines JAR
 
 on:
   push:
@@ -11,6 +11,13 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Extract project ZIP if present
+        run: |
+          for f in *.zip; do
+            [ -f "$f" ] && unzip -o "$f" -x ".github/*"
+          done
+          test -f src/main/resources/META-INF/neoforge.mods.toml
 
       - name: Set up JDK 21
         uses: actions/setup-java@v4
@@ -26,8 +33,11 @@ jobs:
       - name: Build Mod JAR
         run: gradle build
 
+      - name: Verify JAR size
+        run: ls -lh build/libs/*.jar
+
       - name: Upload Compiled JAR
         uses: actions/upload-artifact@v4
         with:
-          name: tierforge-1.21.1-neoforge-jar
+          name: tierforge-tools-mines-1.21.1-neoforge-jar
           path: build/libs/*.jar
